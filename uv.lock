@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
     "python_full_version >= '3.12' and sys_platform != 'ios'",
@@ -111,16 +111,16 @@ wheels = [
 
 [[package]]
 name = "meson-python"
-version = "0.21.0"
+version = "0.22.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "meson" },
     { name = "packaging" },
     { name = "pyproject-metadata" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/52/08/c57125a1d29b719aa4268df29fa41bb3d384d7751046624480bd8a094489/meson_python-0.21.0.tar.gz", hash = "sha256:595c2f40b76692c78274c87b733379d86562583e9ffb975487b9eafada03055b", size = 113370, upload-time = "2026-09-07T13:36:11.172Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/b4/40/343ae23722d5d66a7b94b752d1b194202640995296379333b274b1860871/meson_python-0.22.1.tar.gz", hash = "sha256:52c88628b0e5671592dc2306613fb5f6f3615fd24def059b9894f143b7f9a139", size = 121887, upload-time = "2026-10-01T23:17:15.251Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/bc/64/28280d983512b8d13efac5cc841e1ed05dd6e0bbc71e0daf8c9c0c028609/meson_python-0.21.0-py3-none-any.whl", hash = "sha256:b5d93fc66c80874c28916f6cb55a912fcd92a699563a4047158c50216867ad94", size = 29273, upload-time = "2026-09-07T13:36:09.863Z" },
+    { url = "https://files.pythonhosted.org/packages/96/62/0c1cf20fe158b0e623e78acbf5fb6de5f1410a408f65f727e4090497627b/meson_python-0.22.1-py3-none-any.whl", hash = "sha256:258fde948cf45aab5df23fcc9e17a9050ee73d4e1002fe6cf86519f61c414778", size = 31271, upload-time = "2026-10-01T23:17:13.76Z" },
 ]
 
 [[package]]
